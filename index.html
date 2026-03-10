@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backgammon Teacher</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>Backgammon Teacher</h1>
+            <div class="header-controls">
+                <button id="new-game-btn" class="btn btn-primary">New Game</button>
+                <button id="hint-btn" class="btn btn-secondary">Show Hint</button>
+                <button id="puzzle-btn" class="btn btn-secondary">Puzzles</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <aside class="left-panel">
+                <div class="panel-section">
+                    <h3>Game Settings</h3>
+                    <div class="setting-group">
+                        <label for="difficulty">AI Difficulty:</label>
+                        <select id="difficulty">
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced" selected>Advanced</option>
+                            <option value="expert">Expert</option>
+                        </select>
+                    </div>
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="show-hints" checked>
+                            Show move suggestions
+                        </label>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>Game Info</h3>
+                    <div id="game-info">
+                        <p>White: <span id="white-pip">167</span> pips</p>
+                        <p>Black: <span id="black-pip">167</span> pips</p>
+                        <p>Turn: <span id="current-turn">White</span></p>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>Dice</h3>
+                    <div id="dice-display" class="dice-container">
+                        <div class="die" id="die1">-</div>
+                        <div class="die" id="die2">-</div>
+                    </div>
+                    <button id="roll-btn" class="btn btn-primary btn-full">Roll Dice</button>
+                </div>
+            </aside>
+
+            <div class="board-container">
+                <canvas id="board" width="800" height="600"></canvas>
+                <div id="game-message" class="game-message"></div>
+            </div>
+
+            <aside class="right-panel">
+                <div class="panel-section">
+                    <h3>Position Analysis</h3>
+                    <div id="position-analysis">
+                        <p class="analysis-type">Position Type: <span id="position-type">-</span></p>
+                        <div id="analysis-details"></div>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>Move Suggestions</h3>
+                    <div id="move-suggestions">
+                        <p class="hint-text">Roll the dice and select a checker to see suggestions</p>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>Teaching Tips</h3>
+                    <div id="teaching-tips">
+                        <p>Welcome to Backgammon Teacher! This app will help you learn expert-level backgammon strategy.</p>
+                        <ul>
+                            <li>Click a checker to select it</li>
+                            <li>Valid moves will be highlighted</li>
+                            <li>Use "Show Hint" for move suggestions</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- Puzzle Modal -->
+        <div id="puzzle-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Backgammon Puzzles</h2>
+                    <button class="modal-close" id="puzzle-close">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div id="puzzle-list"></div>
+                    <div id="puzzle-feedback" class="hidden"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Over Modal -->
+        <div id="gameover-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="gameover-title">Game Over</h2>
+                </div>
+                <div class="modal-body">
+                    <p id="gameover-message"></p>
+                    <button id="play-again-btn" class="btn btn-primary">Play Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load scripts in order -->
+    <script src="js/game/board.js"></script>
+    <script src="js/game/dice.js"></script>
+    <script src="js/game/moves.js"></script>
+    <script src="js/game/rules.js"></script>
+    <script src="js/ai/evaluator.js"></script>
+    <script src="js/ai/player.js"></script>
+    <script src="js/ui/renderer.js"></script>
+    <script src="js/ui/input.js"></script>
+    <script src="js/ui/panels.js"></script>
+    <script src="js/teaching/analyzer.js"></script>
+    <script src="js/teaching/suggestions.js"></script>
+    <script src="js/teaching/puzzles.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

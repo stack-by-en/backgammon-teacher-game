@@ -1,0 +1,64 @@
+{
+  "puzzles": [
+    {
+      "id": 1,
+      "name": "Making a Point",
+      "difficulty": "Easy",
+      "description": "Use your dice to make an important point"
+    },
+    {
+      "id": 2,
+      "name": "Safe vs Risky",
+      "difficulty": "Easy",
+      "description": "Choose between a safe play and hitting"
+    },
+    {
+      "id": 3,
+      "name": "Entering from Bar",
+      "difficulty": "Easy",
+      "description": "You have a checker on the bar"
+    },
+    {
+      "id": 4,
+      "name": "Building a Prime",
+      "difficulty": "Medium",
+      "description": "Continue building your prime"
+    },
+    {
+      "id": 5,
+      "name": "The Holding Game",
+      "difficulty": "Medium",
+      "description": "Maintain your anchor while advancing"
+    },
+    {
+      "id": 6,
+      "name": "Duplication",
+      "difficulty": "Medium",
+      "description": "Use duplication to minimize opponent's hits"
+    },
+    {
+      "id": 7,
+      "name": "Backgame Setup",
+      "difficulty": "Hard",
+      "description": "You're behind - set up a backgame"
+    },
+    {
+      "id": 8,
+      "name": "The Blitz",
+      "difficulty": "Hard",
+      "description": "Attack aggressively!"
+    },
+    {
+      "id": 9,
+      "name": "Bearing Off Decision",
+      "difficulty": "Hard",
+      "description": "Bear off or play safe?"
+    },
+    {
+      "id": 10,
+      "name": "Gammon Save",
+      "difficulty": "Hard",
+      "description": "Try to avoid being gammoned"
+    }
+  ]
+}
